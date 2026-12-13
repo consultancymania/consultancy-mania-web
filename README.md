@@ -56,7 +56,7 @@ Until one is set, leads are only written to the server log.
 - [ ] Google Search Console + Google Analytics 4 set up; sitemap at `/sitemap.xml`.
 - [ ] Image rights: confirm you have a licence for every photo in `public/img`.
 
-## Not built yet (planned)
+## Not built yet (planned)h
 
 - CV / transcript upload on the evaluation form (needs file storage, e.g. Vercel Blob or S3).
 - Student portal (dashboard, documents, application tracking).
